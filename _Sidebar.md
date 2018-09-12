@@ -1,3 +1,0 @@
-if语句
-switch语句
-for语句
